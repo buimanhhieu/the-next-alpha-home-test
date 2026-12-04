@@ -7,14 +7,6 @@
 
  
 
-**Phone Support:** +1 (832) 410-8132
-
-**WhatsApp Support:** +1 (832) 241-9226
-
-**Phone Support Hours:** 9AM - 5PM US CDT
-
- 
-
 Having trouble with your screens? Try these common [troubleshooting steps](https://links.optisigns.com/pQ4C).
 
 Outside support hours? Submit a [New Ticket Request](https://links.optisigns.com/new-ticket).

@@ -1,13 +1,22 @@
 # OptiSigns - Getting Started Guide
 **Source:** https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide
 
-### In this article, we'll walk you through everything you need to get your first screen up and running with OptiSigns.
+### In this article, we'll show you how to pair your first screen and put your content on it.
  
+- [What You'll Need](#WhatYoullNeed) 
 - [Set Up Your Hardware](#Set) 
 - [Upload Your Content](#Upload) 
 - [Push Content to Your Screen](#Push) 
 - [Helpful Information](#Helpful) 
-New to OptiSigns, or need a refresher? This is your one-stop guide to getting your screens ready to go. In three steps, you'll set up your hardware, upload your content and push it to your screen.
+- [Troubleshooting](#Troubleshooting) 
+
+---
+
+## What You'll Need
+ 
+-  **An OptiSigns account** - Sign in at [app.optisigns.com](https://app.optisigns.com/). 
+-  **A screen** - A TV or display with an OptiSigns player, such as an OptiStick, a supported smart TV or media player, or a Windows or Mac computer. 
+-  **Your content** - Images, videos or other files you want to show. 
 
 ---
 
@@ -23,7 +32,7 @@ We recommend watching our short how-to video first, so you get to know the basic
 ### Pair Your Screen
 Once the OptiSigns app is installed, launch it. The app will ask if you want it to start automatically whenever the device starts up.
 
-Then, you'll see the pairing screen with a 6-character code:
+Then, you'll see the pairing screen with a 6-character code. You can also scan the QR code on the screen with your phone camera instead of typing the code.
 
 Go to the OptiSigns portal at [app.optisigns.com](https://app.optisigns.com/) and sign in. On the **Screens** page, click **Add Screen**.
 
@@ -53,6 +62,8 @@ For **Content Type**, choose what you want to show: **Asset**, **Playlist** or *
 
 Then click **Change** to pick your content.
 
+In the **Select Asset** window, click the file you want to show, then click **Select**. You can search for a file by name, or switch to **Engage** to pick Engage content.
+
 Finally, click **Save**. Your screen will refresh and display the content you've assigned to it. It's that easy!
 
 ---
@@ -67,5 +78,28 @@ Now that your screens are set up and ready to go, here are some guides to take t
 - Automate your screen with [Schedules](https://support.optisigns.com/hc/en-us/articles/360016981853), or use the [Live & Expire](https://support.optisigns.com/hc/en-us/articles/360042736794) feature. 
 -  [Invite a team member](https://support.optisigns.com/hc/en-us/articles/360016990233) to help you manage your screens. 
 
-### That’s all!
-OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
+---
+
+## Troubleshooting
+Here are a few of the more common issues our customers may face when getting started with OptiSigns, and how to solve them.
+
+#### The Pairing Code Isn't Accepted
+Check that you typed the code exactly as it appears on your screen. If the code on your screen is in lowercase letters, check **Use lowercase pairing code** in the **Add Screen** dialog, then click **Pair** again.
+
+#### The Save Button Is Greyed Out
+**Save** stays greyed out until you change something in the **Edit Screen** dialog. Pick a different **Content Type** or click **Change** to choose new content, and **Save** becomes available.
+
+---
+
+## Contact Support
+Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or contact [support@optisigns.com](mailto:support@optisigns.com) for additional help with getting your first screen up and running.
+
+---
+
+## Related Articles
+ 
+- [OptiStick](https://support.optisigns.com/hc/en-us/articles/27267311796243) 
+- [Set Up, Add, or Unpair a Screen](https://support.optisigns.com/hc/en-us/articles/360016374813) 
+- [How to Create & Use Playlists](https://support.optisigns.com/hc/en-us/articles/28295104605843) 
+- [Guide for Creating Content with OptiSigns](https://support.optisigns.com/hc/en-us/articles/29792081890323) 
+- [Creating and Using Schedules with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016981853)
