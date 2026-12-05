@@ -110,7 +110,7 @@ This issue occurs because the **Main Zone** in the Split Screen app does not hav
   
 You can get an idea of what these settings will look like with this image:
 
-For more information on image ratios, see our article on ****[Stretch, Zoom, and Fit](https://support.optisigns.com/hc/en-us/articles/360026610194-Stretch-your-images-document-Stretch-vs-Fit-vs-Zoom-your-content).
+For more information on image ratios, see our article on ****[Stretch, Zoom, and Fit](https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-does-each-option-do).
 
 Please note that these ratios apply to any app, not just images and videos.
 
@@ -124,3 +124,13 @@ If you want to display each slide for 10 seconds, you will need to set your dura
 
 ## Additional Information
 For any additional questions, concerns, or feedback about OptiSigns, feel free to reach out to our support team at support@optisigns.com.
+
+---
+
+## Related Articles
+ 
+- [How to Create a Scrolling Strip or Bar](https://support.optisigns.com/hc/en-us/articles/360026559613?ref=related) 
+- [How to Create & Use Playlists](https://support.optisigns.com/hc/en-us/articles/28295104605843?ref=related) 
+- [Advanced Playlist Item Playback Control & Campaign Management](https://support.optisigns.com/hc/en-us/articles/22474034993043?ref=related) 
+- [Making a Video Wall with OptiSigns (Video Wall App)](https://support.optisigns.com/hc/en-us/articles/33382537925267?ref=related) 
+- [How to create and use Virtual Screen App](https://support.optisigns.com/hc/en-us/articles/360055900513?ref=related)

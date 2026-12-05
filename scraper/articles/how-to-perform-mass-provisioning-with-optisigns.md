@@ -100,7 +100,7 @@
 ### Apple TV and ChromeOS
  Deployment on an Apple TV or a ChromeOS device has to be done through their respective platforms.
 
- For more, see our articles on [configuring OptiSigns mass deployment on Apple devices](https://support.optisigns.com/hc/en-us/articles/31695220475283-Configuring-Mass-Deployment-with-Jamf-Pro-MDM-on-Apple-Devices) and [how to use OptiSigns Auto Provisioning Template on ChromeOS.](https://support.optisigns.com/hc/en-us/articles/17353256033811-How-to-use-OptiSigns-Auto-Provisioning-Template-on-ChromeOS)
+ For more, see our articles on [configuring OptiSigns mass deployment on Apple devices](https://support.optisigns.com/hc/en-us/articles/31695220475283-Configuring-Mass-Deployment-with-Jamf-Pro-MDM-on-Apple-Devices) and [how to use OptiSigns Auto Provisioning Template on ChromeOS.](https://support.optisigns.com/hc/en-us/articles/49039295567891-ChromeOS-PWA-Instructions)
 
     
 ---

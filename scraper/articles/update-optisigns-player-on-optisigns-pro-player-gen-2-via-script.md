@@ -1,7 +1,7 @@
 # Update OptiSigns player on OptiSigns Pro Player (Gen 2) via script
 **Source:** https://support.optisigns.com/hc/en-us/articles/21449362442003-Update-OptiSigns-player-on-OptiSigns-Pro-Player-Gen-2-via-script
 
-If your Pro Player looks like the image below, read on. If it does not, read on ****[Remote Commands for the OptiSigns Pro Player (Gen 3)](https://support.optisigns.com/hc/en-us/articles/4408658251027-How-to-use-Remote-Command-Execution-Windows-Linux).
+If your Pro Player looks like the image below, read on. If it does not, read on ****[Remote Commands for the OptiSigns Pro Player (Gen 3)](https://support.optisigns.com/hc/en-us/articles/35577511423635-OptiSigns-Pro-Player-Advanced-Features).
 
  
 
@@ -49,3 +49,12 @@ bash~/bin/override_upgrade_schedule.sh 23:30
 
   
  If you have any additional questions or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+
+---
+
+## Related Articles
+ 
+- [OptiSigns Pro/ProMax Player Troubleshooting Guide](https://support.optisigns.com/hc/en-us/articles/40736654972563?ref=related) 
+- [OptiSigns Pro Player Advanced Features](https://support.optisigns.com/hc/en-us/articles/35577511423635?ref=related) 
+- [ProPlayer](https://support.optisigns.com/hc/en-us/articles/32272215514131?ref=related) 
+- [Remotely Control and Command OptiSigns Devices](https://support.optisigns.com/hc/en-us/articles/360055486554?ref=related)

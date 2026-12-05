@@ -38,7 +38,7 @@ Set up configuration for your Live TV with Ads app:
 -  Ads Interval: How often the ads should be played. It's a good idea to have the Ads not to show up constantly, but pop in every few minutes. 
 -  Position: Where the ads will be played (Bottom Right, Top Left, etc.) or you can customize your own 
 -  Ad Size: How large the ads should be on your screen 
--  Scale Ad: If the ad is not fit in your ad frame. i.e. your ad frame ratio is 16:9 and your ad is 9:9, what should the player do: [Nothing, Fit, Zoom or Stretch](https://support.optisigns.com/hc/en-us/articles/360026610194)?. 
+-  Scale Ad: If the ad is not fit in your ad frame. i.e. your ad frame ratio is 16:9 and your ad is 9:9, what should the player do: [Nothing, Fit, Zoom or Stretch](https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-does-each-option-do)?. 
 -  Play For: How long the Ad should be played on the screen (This setting determine how long the ads will be played, not the Playlist duration) 
 -  Rest For: To avoid constant ads playing, you can set this value so there will guarantee rest time between ads 
 -  Animation: Select how do you want the ad to be animated in. This will help to grab attention. Good effects are: Tada, Jello, Wobble, Swing, Rubber Band. You can select Random for randomize of animation effects. 

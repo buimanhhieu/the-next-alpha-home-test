@@ -35,7 +35,7 @@ Set up your Flash Message:
 
  
 -  **Name**: Name of your Flash Message App, this is the name in your asset list and will **not** be displayed on your screens. 
--  **Target:** Select the screens you want to target, or screens that has certain tags. Learn more about screens tagging [here](https://support.optisigns.com/hc/en-us/articles/360051746974).
+-  **Target:** Select the screens you want to target, or screens that has certain tags. Learn more about screens tagging [here](https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns).
 
  
 
@@ -103,6 +103,14 @@ You can Expire it immediately by clicking **...** button and hitting **Expire No
 
 You have created your Flash Message App, and know how to activate it.
 
+---
+
+## Related Articles
+ 
+  - [How to Use the Emergency Feed App](https://support.optisigns.com/hc/en-us/articles/4409673381011?ref=related) 
+  - [How to Use the Emergency Message/Alert App](https://support.optisigns.com/hc/en-us/articles/360052513253?ref=related) 
+  - [How to Use the CAP Alert App](https://support.optisigns.com/hc/en-us/articles/6604468198291?ref=related) 
+  - [Feeds and How to Use Them](https://support.optisigns.com/hc/en-us/articles/24338756617747?ref=related) 
 ****
 ## That's all!
 OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).

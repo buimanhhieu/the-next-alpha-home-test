@@ -7,7 +7,7 @@ OptiSigns AI Camera app that allows you to use any camera, plug into the device 
 
 2. Responsively display different content based on demographic of viewers standing in front of your screens.
 
-This feature is supported on [Linux](https://support.optisigns.com/hc/en-us/articles/360034379573-Linux), [Windows](https://support.optisigns.com/hc/en-us/articles/360034379293-Windows), and [Android Device](https://support.optisigns.com/hc/en-us/articles/1500004585601-OptiSigns-Pre-Configured-Android-Device).
+This feature is supported on [Linux](https://support.optisigns.com/hc/en-us/articles/360034379573-Linux), [Windows](https://support.optisigns.com/hc/en-us/articles/360034379293-Windows), and [Android Device](https://support.optisigns.com/hc/en-us/articles/31960461758611-How-to-Order-a-Preconfigured-OptiSigns-Android-Stick).
 
  
 
@@ -130,6 +130,14 @@ If you are using Windows just download & run [optisigns-ai-detection.exe.](https
 
 The app will log events it detected like below.
 
+---
+
+## Related Articles
+ 
+- [Audience Intelligence (AI Camera) FAQs](https://support.optisigns.com/hc/en-us/articles/360058259834?ref=related) 
+- [OptiSigns IoT Sensor Add-on - Quick Start](https://support.optisigns.com/hc/en-us/articles/13097501958291?ref=related) 
+- [How to run OptiSigns AI Add-on on start up in Windows](https://support.optisigns.com/hc/en-us/articles/360058345334?ref=related) 
+- [How to manually install & activate OptiSigns AI Add-on on Linux or Raspberry Pi](https://support.optisigns.com/hc/en-us/articles/360060676993?ref=related) 
 **That's all!**
 
  

@@ -117,7 +117,7 @@ https://username:password@www.example.com/
 ---
 
 ## Signing In on the Device
-You can also show a login page in the [Website app](https://support.optisigns.com/hc/en-us/articles/360016382473), then connect a mouse and keyboard to the device and sign in there. On a Fire TV Stick, you can connect them with a [USB hub adaptor](https://support.optisigns.com/hc/en-us/articles/360055080914).
+You can also show a login page in the [Website app](https://support.optisigns.com/hc/en-us/articles/360016382473), then connect a mouse and keyboard to the device and sign in there. On a Fire TV Stick, you can connect them with a [USB hub adaptor](https://support.optisigns.com/hc/en-us/articles/360016174554-How-to-Set-Up-and-Manage-OptiSigns-on-Amazon-FireTV-and-Firesticks).
 
 We recommend this only as a last resort:
 
@@ -126,6 +126,16 @@ We recommend this only as a last resort:
 - Someone has to be at the device to sign in. 
 - If the device's cache is cleared, or the website signs you out, someone has to sign in again. 
 If you can, use one of the options above instead.
+
+---
+
+## Related Articles
+ 
+- [How to use the Web Scripting App](https://support.optisigns.com/hc/en-us/articles/1500012522362?ref=related) 
+- [How to use Secured Dashboard App](https://support.optisigns.com/hc/en-us/articles/19589190970771?ref=related) 
+- [How to use OptiSigns Screen Capture app](https://support.optisigns.com/hc/en-us/articles/6086986017299?ref=related) 
+- [How to Use the Website App and Display URLs on OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016382473?ref=related) 
+- [How to Install a Root Certificate and Display an Internal Website on Screens](https://support.optisigns.com/hc/en-us/articles/35184720136595?ref=related) 
 
 ### That’s all!
 OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).

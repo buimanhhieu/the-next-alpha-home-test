@@ -199,7 +199,6 @@ For more information, see the relevant article on Device Scaling:
 
  
 - ****[Gen 3 Device Scaling](https://support.optisigns.com/hc/en-us/articles/28026588373139-How-to-Fix-The-Scaling-Issue-on-OptiSigns-Android-Device-Gen-3) 
-- ****[Gen 2 Device Scaling](https://support.optisigns.com/hc/en-us/articles/27607906766483-How-to-Fix-The-Scaling-Issue-on-OptiSigns-Android-Device) 
 
 ### Designer or Template Sizing Issues
 If using the ****[Designer app](https://support.optisigns.com/hc/en-us/articles/4404151402899-How-to-use-OptiSigns-Template-Designer-app-to-make-your-Digital-Signs-in-minutes)**, **try setting the canvas size to 960x540, or change the display size on Android.

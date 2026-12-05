@@ -137,7 +137,7 @@ This window provides information about your system in the form of Python lists a
 
 ---
 
-Explore more about executing remote commands on Android by [clicking here](https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices), and for Windows, [click here.](https://support.optisigns.com/hc/en-us/articles/4408658251027)
+Explore more about executing remote commands on Android by [clicking here](https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices), and for Windows, [click here.](https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices)
 
 ---
 

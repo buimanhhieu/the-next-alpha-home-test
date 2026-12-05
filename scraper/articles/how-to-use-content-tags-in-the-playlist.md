@@ -15,7 +15,7 @@ In your Playlist settings by clicking on the **Cog** icon > Selecting **Advanced
 -  **Use Asset Default:** The playlist will follow each individual assets' tags.
 ****
 ## How to Set Up 'Use Asset Default'
-Create a tag for your desired assets in the Files/Assets page. Follow ****[this guide](https://support.optisigns.com/hc/en-us/articles/360056397634-Asset-Tagging-How-does-it-work) to learn more on how to do this.
+Create a tag for your desired assets in the Files/Assets page. Follow ****[this guide](https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns) to learn more on how to do this.
 
 Add all items to the playlist. Follow ****[this guide](https://support.optisigns.com/hc/en-us/articles/28295104605843) if you need more information on this step.
 
@@ -75,3 +75,13 @@ You also have the option to set an exclusion rule, which will prevent any assets
 By following these steps, you can efficiently manage and customize tags for playlists and individual assets.
 
 **That's it!**
+
+---
+
+## Related Articles
+ 
+- [Tagging in OptiSigns](https://support.optisigns.com/hc/en-us/articles/38062664690195?ref=related) 
+- [Advanced Playlist Item Playback Control & Campaign Management](https://support.optisigns.com/hc/en-us/articles/22474034993043?ref=related) 
+- [How to Create and Use Nested Playlists](https://support.optisigns.com/hc/en-us/articles/360043621953?ref=related) 
+- [Creating and Using Schedules with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016981853?ref=related) 
+- [How to Control and Schedule Playlist Items](https://support.optisigns.com/hc/en-us/articles/20062273670163?ref=related)
