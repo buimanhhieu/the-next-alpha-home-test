@@ -1,51 +1,36 @@
 # How to Set Up and Manage OptiSigns on Amazon FireTV and Firesticks
 **Source:** https://support.optisigns.com/hc/en-us/articles/360016174554-How-to-Set-Up-and-Manage-OptiSigns-on-Amazon-FireTV-and-Firesticks
 
-### In this article, we'll show how to set up OptiSigns on an Amazon Fire TV or Fire TV Stick, and how to look after the device from its own Settings menu.
+### In this article, we'll set up OptiSigns on an Amazon Fire TV or Fire TV Stick, pair it with your account, and look after the device from its own Settings menu.
  
-- [Which Fire TV Devices Work with OptiSigns?](#WhichFireTVDevicesWorkWithOptiSigns) 
-- [What You'll Need](#WhatYoullNeed) 
-- [Setting Up Your Fire TV](#SettingUpYourFireTV) 
-- [Installing the OptiSigns App](#InstallingTheOptiSignsApp) 
+- [Which Devices Work and What You'll Need](#WhichFireTVDevicesWorkWithOptiSigns) 
+- [Set Up Your Fire TV and Install OptiSigns](#SettingUpYourFireTV) 
 - [Pairing Your Fire TV with OptiSigns](#PairingYourFireTVWithOptiSigns) 
--  [Managing Your Fire TV](#ManagingYourFireTV) 
-  - [Keep OptiSigns Running](#KeepOptiSignsRunning) 
-  - [Allow OptiSigns to Use Storage](#AllowOptiSignsToUseStorage) 
-  - [Clear the OptiSigns App's Cache or Data](#ClearTheOptiSignsAppsCacheOrData) 
-  - [Turn On Automatic App Updates](#TurnOnAutomaticAppUpdates) 
-  - [Update Fire OS](#UpdateFireOS) 
-  - [Change the Time Zone](#ChangeTheTimeZone) 
-  - [Reinstall the OptiSigns App](#ReinstallTheOptiSignsApp) 
-  - [Install the OptiSigns App from an APK File](#InstallTheOptiSignsAppFromAnAPKFile) 
-  - [Factory Reset Your Fire TV](#FactoryResetYourFireTV) 
-  
-- [Connecting a Keyboard and Mouse](#ConnectingAKeyboardAndMouse) 
-- [Restarting OptiSigns Remotely](#RestartingOptiSignsRemotely) 
+- [Managing Your Fire TV](#ManagingYourFireTV) 
 - [Troubleshooting](#Troubleshooting) 
-Turn a TV with an Amazon Fire TV Stick into a digital sign. Install the OptiSigns app from the Amazon Appstore, pair it with your account, and manage what it shows from the OptiSigns portal.
+Turn a TV with an Amazon Fire TV Stick into a digital sign. Install the OptiSigns app on the Fire TV, pair it with your account, and manage what it shows from the OptiSigns portal.
 
 This article also covers the Fire TV settings that keep OptiSigns running smoothly, from clearing the app's cache to a full factory reset.
 
 ---
 
 ## Which Fire TV Devices Work with OptiSigns?
-Whether a Fire TV can run OptiSigns unattended depends on its operating system:
+OptiSigns runs on Fire TV devices with either of Amazon's two operating systems. What differs is whether OptiSigns can start by itself when the device powers on.
 
  
--  **Fire OS 7** - Works, including starting OptiSigns automatically when the device powers on. This covers the Fire TV Stick 4K (Gen 1), older Fire TV Sticks and the [Fire TV Stick Lite](https://www.amazon.com/fire-tv-stick-lite-latest-alexa-voice-remote-lite/dp/B091G4YP57/). The Lite is slow, so we don't recommend it even though it works. Amazon may update these devices to a newer OS in the future. 
--  **Fire OS 8** - Not supported. Since October 2024, [Amazon no longer lets apps start automatically](https://www.aftvnews.com/amazon-blocks-long-running-fire-tv-capability-breaking-popular-apps-with-no-warning-and-giving-developers-the-runaround/) on Fire OS 8. This covers the current [Fire TV Stick 4K](https://www.amazon.com/all-new-amazon-fire-tv-stick-4k/dp/B0BP9MDCQZ/), the [Fire TV Stick 4K Max](https://www.amazon.com/all-new-amazon-fire-tv-stick-4k-max/dp/B0BP9SNVH9/) and TVs with Fire TV built in. If you are comfortable with ADB commands, see [How to Enable Auto-Start on Fire OS 8 Devices](https://support.optisigns.com/hc/en-us/articles/23274673797139). 
--  **Vega OS** - Works with limits. This covers the [Fire TV Stick 4K Select](https://amzn.to/3PaJaRD) and the [Fire TV Stick HD](https://amzn.to/4efNBop). OptiSigns must be opened by hand each time the device starts, and the app goes to sleep unless a video plays every few minutes, so it can't show images on their own. Add at least one video to your Playlist, between your images. 
-If you already have a Fire OS 7 device, read on to set it up.
+-  **Fire OS** - The OptiSigns app installs and runs on Fire TV Sticks and TVs with Fire TV built in. On older devices, OptiSigns can start automatically when the device powers on. 
+-  **Fire OS 8** - Since October 2024, [Amazon no longer lets apps start automatically](https://www.aftvnews.com/amazon-blocks-long-running-fire-tv-capability-breaking-popular-apps-with-no-warning-and-giving-developers-the-runaround/) on Fire OS 8 devices, such as the current Fire TV Stick 4K, the Fire TV Stick 4K Max and many TVs with Fire TV built in. After a restart, open OptiSigns by hand. If you are comfortable with ADB commands, see [How to Enable Auto-Start on FireOS 8 Devices](https://support.optisigns.com/hc/en-us/articles/23274673797139). 
+-  **Vega OS** - Newer devices such as the Fire TV Stick 4K Select run Vega OS. OptiSigns works on them, but open it by hand each time the device starts. Keep each Playlist under 2 GB, because larger Playlists may cause performance issues on these devices. 
 
 ---
 
 ## What You'll Need
  
-- An OptiSigns account - any plan 
-- An Amazon Fire TV Stick or Fire TV running Fire OS 7 or Vega OS 
-- The power adapter and cable that came with your Fire TV 
-- A Wi-Fi connection and an Amazon account 
-- A TV with a free HDMI port 
+- An OptiSigns account on a paid plan or a free trial. The Free Plan doesn't support Fire TV devices. 
+- An Amazon Fire TV Stick or a TV with Fire TV built in. 
+- The power adapter and cable that came with your Fire TV. 
+- A Wi-Fi connection and an Amazon account. 
+- A TV with a free HDMI port, if you're using a Fire TV Stick. 
 
 ---
 
@@ -54,42 +39,39 @@ Plug the Fire TV Stick into your TV's HDMI port and connect it to power.
 
 Turn on the Fire TV and follow the on-screen instructions to connect to Wi-Fi and sign in with your Amazon account. The Fire TV needs an internet connection to work.
 
----
-
-## Installing the OptiSigns App
+### Installing the OptiSigns App
 On the Fire TV home screen, go to **Find** and select **Search**.
 
 Type **OptiSigns**. Fire TV search can be fiddly while you type, so once you've entered the name, press down on the remote until **Optisigns** is highlighted, then select it.
 
-Select **Download** on the OptiSigns Digital Signage app.
+Select **Download** on the **OptiSigns Digital Signage** app.
 
-Once the app is installed, open it. It asks whether to start automatically when the device starts up. Select **Yes**, unless you want to open the app by hand every time.
+Once the app is installed, open it. If it asks whether to start automatically when the device starts up, select **Yes**.
 
 ---
 
 ## Pairing Your Fire TV with OptiSigns
-When the app opens, it shows a pairing code:
+When the app opens, it shows a pairing code. Keep this code on the screen.
 
-On your computer, go to [app.optisigns.com](https://app.optisigns.com/app/screenManagement) and sign in. If you don't have an account yet, you can create one, or sign in with Google, Facebook or Microsoft.
+On your computer, go to [app.optisigns.com](https://app.optisigns.com/) and log in. If you don't have an account yet, click **Create Account**. You can also log in with Google, Microsoft, Facebook or SSO.
 
 On the **Screens** page, click **Add Screen**.
 
-Type the pair code shown on your TV, then click **Pair**.
+Type the pairing code shown on your TV in **Pair code**, then click **Pair**.
 
 The TV now shows **Paired**, and you're ready to assign content.
 
 To get content onto your new screen, see:
 
  
-- [Set Up & Add a Screen](https://support.optisigns.com/hc/en-us/articles/360016374813) 
-- [How to Upload & Manage Your Files/Assets](https://support.optisigns.com/hc/en-us/articles/360016247974) 
+- [How to Upload & Manage Your Files/ Assets](https://support.optisigns.com/hc/en-us/articles/360016247974) 
 - [How to Create & Use Playlists](https://support.optisigns.com/hc/en-us/articles/28295104605843) 
 - [Creating and Using Schedules with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016981853) 
 
 ---
 
 ## Managing Your Fire TV
-Everything in this section starts from the Fire TV's **Settings**. Press **Home** on the remote, then select the gear icon at the right of the menu bar.
+Everything in this section starts from the Fire TV's **Settings**. Press **Home** on the remote, then select the gear icon at the right of the menu bar. The pictures show Fire OS; menus on Vega OS devices may look different.
 
 ### Keep OptiSigns Running
 A Fire TV can pause OptiSigns after 4 hours without a button press and ask "Are you still watching?". To stop it, turn off **Still Watching**.
@@ -113,7 +95,7 @@ Select **OptiSigns**.
 
 Select **Permissions**.
 
-**Storage** is set to **DENY**. Select it to change it to **ALLOW**.
+If **Storage** is set to **DENY**, select it to change it to **ALLOW**.
 
 Open OptiSigns again, and your content will start playing.
 
@@ -158,10 +140,10 @@ In **Settings**, go to **Applications** > **Manage Installed Applications** > **
 
 Select **Uninstall** again to confirm.
 
-Then install the app again from the Appstore, as in [Installing the OptiSigns App](#InstallingTheOptiSignsApp) above. The Fire TV keeps its pairing, so you don't need to pair it again.
+Then install the app again from the Appstore, as in [Installing the OptiSigns App](#InstallingTheOptiSignsApp) above. If the TV shows a pairing code when the app opens, pair it again as in [Pairing Your Fire TV with OptiSigns](#PairingYourFireTVWithOptiSigns).
 
 ### Install the OptiSigns App from an APK File
-We strongly recommend installing OptiSigns from the Amazon Appstore, so Amazon keeps it up to date for you. If you can't use the Appstore, you can install the app file (APK) directly.
+We strongly recommend installing OptiSigns from the Amazon Appstore, so Amazon keeps it up to date for you. If you can't use the Appstore on a Fire OS device, you can install the app file (APK) directly.
 
 In **Settings**, select **My Fire TV**, then **Developer options**.
 
@@ -171,7 +153,7 @@ Select **Turn On** to accept the warning.
 
 From the Appstore, install the free **Downloader** app.
 
-Open Downloader and enter `https://links.optisigns.com/fireos`. When the file has downloaded, select **Install**. OptiSigns then appears with your other apps on the Fire TV home screen.
+Open **Downloader** and enter **https://links.optisigns.com/fireos**. When the file has downloaded, select **Install**. OptiSigns then appears with your other apps on the Fire TV home screen.
 
 ### Factory Reset Your Fire TV
 If nothing else has worked, a factory reset returns the Fire TV to the state it left the factory in.
@@ -180,13 +162,10 @@ In **Settings**, select **My Fire TV**, then **Reset to Factory Defaults**.
 
 Select **Reset**. The reset takes a few minutes.
 
----
-
-## Connecting a Keyboard and Mouse
+### Connecting a Keyboard and Mouse
 To sign in to content behind a login, such as a Jira board or a Power BI or Tableau dashboard, you need to type on the Fire TV. Pair a [Bluetooth keyboard](https://www.amazon.com/Logitech-Illuminated-Living-Room-Keyboard-Touchpad/dp/B00ZOPVSKW/), or use a [USB hub adapter](https://www.amazon.com/gp/product/B00LTHBCNM/) to connect a wired or wireless USB keyboard and mouse.
 
----
-
+### Restarting OptiSigns Remotely
 If you're not on site, you can check whether a Fire TV is on and restart OptiSigns from your phone with the Amazon Fire TV app, available for iPhone and Android.
 
 Set this up while you're on site:
@@ -199,27 +178,45 @@ The app lists the Fire TVs it can reach. If a device isn't listed, it's powered 
 
 To restart OptiSigns, select the Fire TV in the list. Press **Back** to close OptiSigns, then open your apps list.
 
-Select OptiSigns to open it again.
+Select **OptiSigns** to open it again.
 
 ---
 
 ## Troubleshooting
-For black screens, network problems and power issues, start with the [Amazon TV / FireStick Troubleshooting Guide](https://support.optisigns.com/hc/en-us/articles/27463953562899). These are the fixes covered in this article:
+Here are a few of the more common issues our customers may face when using OptiSigns on a Fire TV, and how to solve them. For black screens, network problems and power issues, also see the [Amazon TV / FireStick Troubleshooting Guide](https://support.optisigns.com/hc/en-us/articles/27463953562899).
 
-#### "Are you still watching?" appears, or OptiSigns stops after 4 hours
-Turn off Still Watching. See [Keep OptiSigns Running](#KeepOptiSignsRunning).
+#### "Free Plan Does Not Support Amazon Fire TV" When Pairing
+The Free Plan doesn't support Fire TV devices. Upgrade to a paid plan or start a free trial, then pair the Fire TV again.
 
-#### The screen stays black
+#### OptiSigns Doesn't Start After the Fire TV Restarts
+On Fire OS 8 and Vega OS devices, apps can't start by themselves. Open OptiSigns from your apps list. On Fire OS 8, see [How to Enable Auto-Start on FireOS 8 Devices](https://support.optisigns.com/hc/en-us/articles/23274673797139).
+
+#### "Are You Still Watching?" Appears, or OptiSigns Stops After 4 Hours
+Turn off **Still Watching**. See [Keep OptiSigns Running](#KeepOptiSignsRunning).
+
+#### The Screen Stays Black
 Allow OptiSigns to use the Fire TV's storage. See [Allow OptiSigns to Use Storage](#AllowOptiSignsToUseStorage).
 
-#### Weather or social media apps don't display correctly
-Update the Fire TV's software. See [Update Fire OS](#UpdateFireOS).
+#### The Screen Says a Playlist Exceeds the 2 GB Limit
+On Vega OS devices, keep each Playlist under 2 GB. Remove or shorten large videos, or split the content across more than one Playlist.
 
-#### Schedules start or end at the wrong time
+#### Schedules Start or End at the Wrong Time
 Check the Fire TV's time zone. See [Change the Time Zone](#ChangeTheTimeZone).
 
-#### OptiSigns is slow or stops working
+#### OptiSigns Is Slow or Stops Working
 Work through these in order, checking after each one: [Clear the OptiSigns App's Cache or Data](#ClearTheOptiSignsAppsCacheOrData), then [Reinstall the OptiSigns App](#ReinstallTheOptiSignsApp), and finally [Factory Reset Your Fire TV](#FactoryResetYourFireTV).
 
-### That’s all!
-OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
+---
+
+## Contact Support
+Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or contact [support@optisigns.com](mailto:support@optisigns.com) for additional help with Fire TV devices.
+
+---
+
+## Related Articles
+ 
+- [Amazon TV / FireStick Troubleshooting Guide](https://support.optisigns.com/hc/en-us/articles/27463953562899?ref=related) 
+- [How to enable auto-start on FireOS 8 devices like Amazon Fire TV Stick 4K Gen 2 (2023 model)](https://support.optisigns.com/hc/en-us/articles/23274673797139?ref=related) 
+- [Amazon Signage Devices: Signage Sticks and Signage Displays](https://support.optisigns.com/hc/en-us/articles/34087061669523?ref=related) 
+- [Set Up, Add, or Unpair a Screen](https://support.optisigns.com/hc/en-us/articles/360016374813?ref=related) 
+- [What hardware and devices are supported?](https://support.optisigns.com/hc/en-us/articles/360021855653?ref=related)

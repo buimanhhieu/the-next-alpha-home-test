@@ -1,49 +1,52 @@
 # How to Use RTSP Streams on OptiSigns Devices
 **Source:** https://support.optisigns.com/hc/en-us/articles/8098889840531-How-to-Use-RTSP-Streams-on-OptiSigns-Devices
 
-### In this article, we'll show how to display a live RTSP camera stream on your screens with the RTSP Stream app, on Android and Fire TV devices and on Windows or Raspberry Pi.
+### In this article, we'll show you how to play a live RTSP camera stream on your screens.
  
-- [What You'll Need](#WhatYoullNeed) 
+- [What You'll Need and Which Devices Play RTSP](#WhatYoullNeed) 
 - [Add the RTSP Stream App](#AddTheRTSPStreamApp) 
--  [Show an RTSP Stream on Windows or Raspberry Pi](#ShowAnRTSPStreamOnWindowsOrRaspberryPi) 
-  - [Convert the Stream in VLC](#ConvertTheStreamInVLC) 
-  - [Add the Stream to OptiSigns](#AddTheStreamToOptiSigns) 
-  
+- [Play RTSP Through VLC](#PlayRTSPThroughVLC) 
 - [Troubleshooting](#Troubleshooting) 
-Show a live feed from an IP camera on your digital signs. The RTSP Stream app plays any RTSP stream, and once you've added it you can put it on as many screens as you like.
-
-How you set it up depends on the device that plays it:
-
- 
--  **Android and Fire TV devices** - Play RTSP streams directly. You only need to add the RTSP Stream app. 
--  **Windows and Raspberry Pi** - Can't play RTSP directly, so the stream is first converted to HTTP with VLC Media Player. 
+The RTSP Stream app shows a live feed from an IP camera on your screens. Once you've added it, you can assign it to as many screens as you like, or add it to a Playlist or Schedule.
 
 ---
 
 ## What You'll Need
  
-- The RTSP URL of your camera or stream 
-- An OptiSigns device on the same network as the camera 
-- For Windows or Raspberry Pi: OptiSigns player version 5.3.2 or newer - [download the latest version](https://www.optisigns.com/download) - and a computer on the same network that can run [VLC Media Player](https://www.videolan.org/vlc/index.html)  
+- The RTSP URL of your camera or stream. The format depends on your camera; check its manual. 
+- An OptiSigns screen on the same network as the camera. 
+- For Windows and Mac screens: a computer on the same network that can run [VLC Media Player](https://www.videolan.org/vlc/index.html). 
+
+---
+
+## Which Devices Play RTSP Directly
+Some players open the RTSP stream themselves. Others need it converted to an HTTP stream with VLC Media Player first.
+
+ 
+-  **Android and Fire TV devices** - Play RTSP streams directly. 
+-  **OptiSigns Pro Player and ProMax** - Play RTSP streams directly. 
+-  **Linux and Raspberry Pi** - Play RTSP streams directly when the mpv player is installed (on Raspberry Pi, omxplayer works too). Without it, use VLC as described in [Play RTSP Through VLC](#PlayRTSPThroughVLC). 
+-  **Windows and Mac** - Can't play RTSP streams directly. Use VLC as described in [Play RTSP Through VLC](#PlayRTSPThroughVLC). 
+To install mpv on Ubuntu, Debian or Raspberry Pi OS, run `sudo apt install mpv` in a terminal, then restart the OptiSigns app so it finds mpv.
 
 ---
 
 ## Add the RTSP Stream App
-Sign in to [app.optisigns.com](https://app.optisigns.com), go to **Files/Assets** and click **Apps**. Search for **RTSP** and click **RTSP Stream**.
+Sign in to [app.optisigns.com](https://app.optisigns.com), go to **Files/Assets** and click **Apps**. Search for **RTSP Stream** and click it.
 
 Fill in the RTSP Stream settings:
 
  
 -  **Name** - The name you'll see in your asset list. It is not shown on your screens. 
--  **URL** - The RTSP URL of your stream, for example `rtsp://username:password@192.168.1.20:554/stream1`. The exact format depends on your camera; check its manual. 
+-  **URL** - The RTSP URL of your stream, for example `rtsp://username:password@192.168.1.20:554/stream1`. 
 
-Click **Save**. Your RTSP Stream is now an asset you can assign to screens, or add to a Playlist or Schedule. To change it later, click it in **Files/Assets**.
+Click **Save**. Your RTSP Stream is now an asset. Assign it to a screen, or add it to a Playlist or Schedule. To change it later, click it in **Files/Assets**.
 
 ---
 
-## Show an RTSP Stream on Windows or Raspberry Pi
+## Play RTSP Through VLC
 
-Windows and Raspberry Pi players can't play RTSP directly. Instead, VLC Media Player on a computer on your network converts the RTSP stream to an HTTP stream, and OptiSigns plays that.
+Use this method for Windows and Mac screens, and for Linux or Raspberry Pi screens without mpv. VLC Media Player on a computer on your network converts the RTSP stream to an HTTP stream, and OptiSigns plays that.
 
 ### Convert the Stream in VLC
 Open VLC Media Player, go to **Media** and click **Open Network Stream**.
@@ -64,24 +67,37 @@ Check **Generated stream output string**: it must contain **vcodec=theo** and **
 
 VLC starts converting. The progress bar moves while it streams.
 
-### Add the Stream to OptiSigns
 Add the RTSP Stream app as described in [Add the RTSP Stream App](#AddTheRTSPStreamApp). In **URL**, enter the HTTP address from VLC, `http://<the computer's IP address>:9999/stream.ogv`, instead of the RTSP URL.
 
-Click **Save**, then assign the RTSP Stream to your Windows or Raspberry Pi screen.
+Click **Save**, then assign the RTSP Stream to your screen.
 
 ---
 
 ## Troubleshooting
-Here are a few common issues our customers run into when using the RTSP app, and how to solve them.
+Here are a few of the more common issues our customers may face when using the RTSP Stream app, and how to solve them.
 
-#### The Stream Stays Black on an Android or Fire TV Device
+#### The Stream Stays Black on a Screen That Plays RTSP Directly
 Check that the RTSP URL plays in VLC on a computer on the same network. If it doesn't play there, the URL, the username and password, or the camera's network settings are wrong.
 
-#### The Stream Doesn't Play on Windows or Raspberry Pi
-Check that VLC is still running and streaming on the computer, that you entered the HTTP address rather than the RTSP URL, and that the player is version 5.3.2 or newer.
+#### The Stream Doesn't Play on a Linux or Raspberry Pi Screen
+Check that mpv is installed (or omxplayer on Raspberry Pi), and restart the OptiSigns app after installing it. If you'd rather not install mpv, use [Play RTSP Through VLC](#PlayRTSPThroughVLC).
+
+#### The Stream Doesn't Play on a Windows or Mac Screen
+These screens can't open an RTSP URL. Check that the URL in the app is the HTTP address from VLC, not the RTSP URL, and that VLC is still running and streaming on the computer.
 
 #### The Stream Plays in VLC but Not on the Screen
-Check that the signage device is on the same network as the camera, or as the computer running VLC, and that no firewall blocks port 9999 on that computer.
+Check that the screen is on the same network as the computer running VLC, and that no firewall on that computer blocks port 9999.
 
-### That’s all!
-OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
+---
+
+## Contact Support
+Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or contact [support@optisigns.com](mailto:support@optisigns.com) for additional help with RTSP streams.
+
+---
+
+## Related Articles
+ 
+- [How to use the Video Stream app](https://support.optisigns.com/hc/en-us/articles/8369526604435?ref=related) 
+- [How to use HDMI & other video input sources in with OptiSigns](https://support.optisigns.com/hc/en-us/articles/1500002042241?ref=related) 
+- [How to put Live TV on your screens with OptiSigns](https://support.optisigns.com/hc/en-us/articles/10159088954387?ref=related) 
+- [Video Codec or Video Playback Issues and How to Re-encode Videos](https://support.optisigns.com/hc/en-us/articles/360038992973?ref=related)
