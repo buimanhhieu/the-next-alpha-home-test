@@ -1,129 +1,137 @@
 # How to Create and Use the Split Screen App
 **Source:** https://support.optisigns.com/hc/en-us/articles/360026559573-How-to-Create-and-Use-the-Split-Screen-App
 
-The Split Screen feature in OptiSigns allows you to divide your screen into different zones or regions, enabling a more dynamic display of content. This feature is supported on all platforms except Roku and Apple TV. Commonly referred to as Split Screens, Screen Zones, or Screen Layouts, this guide will walk you through the steps to create and use the split screen app.
-
-## Steps to Create & Use the Split Screen App
-
-### 1. Creating a Split Screen App
-
+### In this article, we'll create a split screen, fill each zone with content, and put it on your screens.
  
-1.  **Navigate to Assets/Files**: Click on the `Files/Assets` tab in the OptiSigns portal. 
-2.  **Select the App**: Click on the `App` option. 
-3.  **Choose Split Screen**: Select `Split Screen` from the available options. 
+- [What You'll Need and How It Works](#WhatYoullNeed) 
+- [Create a Split Screen](#CreateASplitScreen) 
+- [Set Up Your Zones](#SetUpYourZones) 
+- [Adjust Split Screen Settings](#AdjustSplitScreenSettings) 
+- [Preview, Save and Put It on a Screen](#PreviewSaveAndPutItOnAScreen) 
+- [Troubleshooting and Frequently Asked Questions](#Troubleshooting) 
+The Split Screen app divides your screen into zones, and each zone plays its own content. You might have a video in one zone, a social media feed in another, and a weather ticker scrolling along the bottom. You may also know this as screen zones or screen layouts.
 
-### 2. Selecting a Template
+---
 
-1.  **Choose a Template**: Templates provide a starting point. You can modify the zone dimensions later or create your own Custom layout.
-  - For this article, we will use `2 Mains + 1 Ticker` in examples.
+## What You'll Need
  
-
-### 3. Configuring Zones
-
- 
-1.  **Name Your Split Screen**: Enter a name for your Split Screen. This name will appear in the Asset list. 
-2.  **Adjust Orientation:** Change the split screen to landscape or portrait orientation. 
-3.  **Name the Zone:** Not required to change, but you can give each zone a name. 
-4.  **Adjust Zone Dimensions**: Modify the position and dimensions of the zones if needed. 
-  1. The numbers are in percentages to ensure the layout scales appropriately regardless of screen resolution. 
-  2. Or, you can click on a zone, and drag and drop the edges to change the zone's size. 
+- An OptiSigns account on the ****[Standard Plan or higher](https://www.optisigns.com/pricing), with at least one screen.
+  - An OptiSigns Free plan allows only up to 3 zones per screen
   
-5.  **Assign Content to Zones**: For each zone, select the type of content you want it to play (asset, playlist, or schedule). 
-6.  **Add or Adjust the Zones:** Use the options on this bar to change the colored zones. 
-  -  **Plus Icon:** Will add another zone. 
-  -  **Undo and Redo:** Either reverse an action or reapply an action you undid. 
-  -  **Adjust Layering of Zones:** Send zones backward, to the back, forward, or to the front. These are useful if your zones overlap each other. 
-  -  **Delete:** Select a zone and delete it from the customization board.  
-  
+- The content you want in each zone: files, apps, playlists or schedules you already have in OptiSigns. 
 
-### 4. Adding a Scrolling Strip
+---
 
--  **Scrolling Strip Integration**: Split Screen can be accompanied by a Scrolling Strip. Apps like Weather, News, Social Media walls, and Stock automatically switch to a scrolling strip format when placed in a scrolling strip-like zone. Learn more about creating a Scrolling Strip ****[here.](https://support.optisigns.com/hc/en-us/articles/360026559613) 
+## How It Works
+A split screen is an asset, like an image or an app. You build it once in the Split Screen editor, then put it on any of your screens. Each zone has its own position and size, and plays an asset, a playlist or a schedule.
 
-### 5. Making Adjustments (Optional)
-After integrating your content, you can make adjustments by hitting the **Settings** wheel:
+---
 
-This will open the **Split Screen Configs** menu:
+## Create a Split Screen
+Click **Files/Assets** at the top of the portal, then click **Apps**.
 
- 
--  **Unit Type** - Change between percentage (%) and pixels on the Zone configuration. 
--  **Resolution **- Choose the final display resolution. This should match the total resolution of the screen you plan to display the split screen on. 
--  **Background Music - **Lets you choose the Zone Playlist background music will be played. 
--  **Audio Zone** - Lets you select which zone audio will be played in. Zones not selected will be muted. 
--  **Primary Zone** - This settings lets you sync timing of all secondary zones to the zone selected. With None selected, all content will play at their own pace. Note that this is only available for **Pro Plus plan **subscribers or above. 
+Type **Split** in the search box, then click **Split Screen**.
 
-### 6. Preview and Save
+The Split Screen editor opens. The left panel has two tabs, **Templates** and **Properties**. The canvas on the right shows your zones, with **Add Zone**, **Undo** and **Redo** above it, and the settings gear, **Push to Screen** and **Preview** on the right.
 
- 
-1.  **Preview**: Click `Preview` to see how the Split Screen looks. 
-2.  **Save**: Once satisfied with the layout, click `Save`. Your Split Screen will be added to your Asset list. 
+Click a template in the **Templates** tab to start from a ready-made layout, such as **2 Mains + 1 Ticker**, **2 Mains**, **4 Splits** or **4 Splits + Ticker**. Some templates are for portrait screens. Click **Custom** to start from a blank canvas. You can change every zone later, so pick the one closest to what you want. In this article, we use **2 Mains + 1 Ticker**.
 
-### 7. Assigning Split Screen to Your Screens
- 
-1.  **Navigate to Screens Tab**: Go to the `Screens` tab. 
-2.  **Edit Screen**: Click `Edit` on the screen you want to assign the Split Screen to. 
-3.  **Assign Split Screen**: Set `Type` to `Asset` and select the newly created Split Screen asset. 
+If you switch templates after you've made changes, you'll be asked to confirm. The new template replaces your zones, and the content you set in them.
 
-## Frequently Asked Questions
-****
-#### I can't get some of my split screens to display as full screen. What can I do?
-This issue occurs because the **Main Zone** in the Split Screen app does not have a 16:9 ratio. Here are a few ways to resolve this and ensure the content fits your Main Zone:
+---
+
+## Set Up Your Zones
+Click the **Properties** tab, then enter a **Name** for your split screen. This is the name you'll see in your Files/Assets list. Under **Orientation**, choose **Landscape** or **Portrait** to match your screen.
+
+Below the name, each zone has its own card. Click a zone's card, or click the zone on the canvas, to open it. You can rename the zone in the box at the top of its card. Each zone needs a different name.
+
+Click **Select Content** under **Type** and choose what the zone plays:
 
  
-1.  **Resize the Designer Asset:**
+-  **Asset** - A single file or app, such as an image, video, document or Weather app. 
+-  **Playlist** - One of your playlists. Its items play in order, on a loop. 
+-  **Schedule** - One of your schedules, so the zone plays different content at different times. 
 
-  
-  - Ensure your asset size matches that of the **Main Zone,**
- 
+For an asset, the **Select Asset** window opens. Find your asset, click it, then click **Select**. For a playlist or a schedule, pick it from the list.
 
- 
-  - For example: in the below screenshot, the Main Zone is 1920x970. So you'll want to resize your Designer asset to match that number. 
- 
+The zone card now shows your content. Click **Change** to pick something else. For an image, video, document or Designer asset, **Fit Screen** sets how it fills the zone: **None**, **Stretch**, **Fit** or **Zoom**.
 
-  
+You can't put a split screen inside another split screen, so split screens don't appear in the list.
 
-  
-2.  **Adjust the Main Zone Ratio:**
+### Change a Zone's Position and Size
+Drag a zone on the canvas to move it, or drag its edges to resize it. For exact numbers, click **Position & Size** in the zone's card and enter **Top**, **Left**, **Width** and **Height**. The numbers are percentages of the screen by default, so your layout scales to any screen resolution. To use pixels instead, change **Unit Type** in the settings (see below).
 
-  
-  - Change the Main Zone size to **1920x1080**, and use other zones as an overlay.
- 
+Click **Add Zone** above the canvas to add a new zone. Use **Undo** and **Redo** next to it to reverse or repeat a change.
+
+When you select a zone, a toolbar appears above it. Zones can overlap, and these buttons decide which one is on top. Hover over a button to see its name. You can also right-click a zone for the same commands.
 
  
-  - This works best with scrolling strips 
+-  **Send to Back** - Moves the zone behind all other zones. 
+-  **Send Backward** - Moves the zone back one layer. 
+-  **Bring Forward** - Moves the zone up one layer. 
+-  **Bring to Front** - Moves the zone in front of all other zones. 
+-  **Duplicate** - Makes a copy of the zone. 
+-  **Delete** - Removes the zone. 
+
+### Add a Scrolling Strip
+A long, thin zone along the top or bottom of the screen makes a great scrolling strip. Apps like Weather, News, social media walls and Stock switch to a scrolling strip format when you put them in a strip-shaped zone. To learn more, see [How to Create a Scrolling Strip or Bar](https://support.optisigns.com/hc/en-us/articles/360026559613).
+
+---
+
+## Adjust Split Screen Settings
+Click the gear above the canvas, on the right, to open **Split Screen Configs**.
+
  
+-  **Unit Type** - Shows zone positions and sizes in percent (**%**) or **Pixels**. 
+-  **Resolution** - The resolution of the screen you'll play the split screen on: **2160p - 4K**, **1440p - 2K**, **1080p - FHD** (the default), **720p - HD**, or **Custom** to enter your own **Width** and **Height**. 
+-  **Background Music** - The zone whose playlist plays background music. Choose **None** for no background music. 
+-  **Audio Zone** - The zone that plays sound. Choose **All** to play sound from every zone. Any other choice mutes the other zones. 
+-  **Primary Zone** - A zone that sets the timing for the others. Choose **None** to let every zone play at its own pace. When you pick a zone, choose which other zones follow its playlist timing. Check **Respect Primary Zone video timing** so that, when the split screen is in a playlist, the primary zone's video finishes before the playlist moves to the next item. Primary Zone appears only if your plan includes it. 
 
-  
+---
 
-  
-3.  **Use the Stretch Option:**
+## Preview, Save and Put It on a Screen
+Click **Preview** to see your split screen play its content. While you preview, click the full screen button to see it larger. Click **Edit** to go back to editing.
 
-  
-  - In the playlist settings, set the **Scale Image** option to **Stretch**.
+When you're happy with your layout, click **Save**. Your split screen is added to your Files/Assets list. Click **Save & Push** instead to save it and then choose the screens to play it on right away. After you save, you can also click **Push to Screen** at the top of the editor.
+
+To put a saved split screen on a screen later, go to **Screens** and click **Edit** next to the screen. Set **Content Type** to **Asset**, click **Change**, choose your split screen, then click **Save**. To learn more, see [Edit Screen: What Does Each Option Do?](https://support.optisigns.com/hc/en-us/articles/360048914673).
+
+---
+
+## Troubleshooting and Frequently Asked Questions
+Here are a few of the more common issues our customers may face when using Split Screen, and how to solve them.
+
+#### My Content Doesn't Fill Its Zone. What Can I Do?
+Most content is made for a full 16:9 screen. A zone usually has a different shape, so the content can show bars at the edges. Here are a few ways to make it fit:
 
  
-  - This will stretch the content to fill the Main Zone.
+-  **Match the size of your content to the zone.** Set **Unit Type** to **Pixels** in the settings, then open the zone's **Position & Size** to see its exact size. For example, if the zone is 1920 x 970, make your Designer asset 1920 x 970. 
+-  **Make the main zone full screen.** Set the main zone to the full size of the screen, such as 1920 x 1080, and lay the other zones on top of it with **Bring to Front**. This works best with scrolling strips. 
+-  **Change how the content scales.** For an asset in the zone, set **Fit Screen** to **Stretch** or **Zoom**. For a playlist, open the playlist, click **More actions** (the three dots), then **Playlist Options**. Under **Scale Settings**, set **Scale Image**, **Scale Video** or **Scale Document** to **Stretch** or **Zoom**, then click **Save**. 
 
- 
- 
+Here's how each scale option looks:
 
-  
-You can get an idea of what these settings will look like with this image:
+These options apply to apps too, not just images and videos. To learn more, see [How to Manage and Edit Your Playlist Settings](https://support.optisigns.com/hc/en-us/articles/28295074995859).
 
-For more information on image ratios, see our article on ****[Stretch, Zoom, and Fit](https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-does-each-option-do).
+#### My Documents (PowerPoint, PDF) Go Through Pages Too Fast. How Can I Fix This?
+When a zone plays a document, its card has a **Duration (seconds)** field. This is how long the whole document stays on screen, not each page.
 
-Please note that these ratios apply to any app, not just images and videos.
+For example, if your slideshow has 10 slides and you set the duration to 10 seconds, each slide shows for only 1 second. To show each slide for 10 seconds, set the duration to 100 seconds: 10 slides times 10 seconds per slide.
 
-****
-#### My documents (PowerPoint, PDFs) go through pages too fast! How can I fix this?
-When selecting a document, there is an additional setting, called **Duration**:
+#### I Can't Add Another Zone
+If you see "Free Plan supports up to 3 zones per Split Screen", your plan limits the number of zones. Upgrade your plan to add more. To compare plans, see [OptiSigns Pricing](https://www.optisigns.com/pricing).
 
-This shows how long on your split screen your document will display. However, please note that this duration applies to ***the entire document**. *Meaning, if you have a slideshow with 10 slides, and set this duration for 10 seconds, each slide will only display for 1 second.
+#### I Get an Error About a Schedule When I Save
+A split screen with a schedule in any of its zones can't be used in a schedule. If your split screen is already in a schedule, choose an asset or a playlist for the zone instead.
 
-If you want to display each slide for 10 seconds, you will need to set your duration to 100 seconds: 10 slides divided by 10 seconds per slide.
+#### I Get an Error That a Zone Name Already Exists
+Each zone in a split screen needs a different name. Rename the zone in the box at the top of its card, then save again.
 
-## Additional Information
-For any additional questions, concerns, or feedback about OptiSigns, feel free to reach out to our support team at support@optisigns.com.
+---
+
+## Contact Support
+Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or contact [support@optisigns.com](mailto:support@optisigns.com) for additional help with Split Screen.
 
 ---
 
