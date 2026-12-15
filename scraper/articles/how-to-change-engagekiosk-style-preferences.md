@@ -25,6 +25,16 @@ You can adjust these settings by:
 Click **Save Changes**.
 
 ---
+
+## Related Articles
+ 
+- [Engage Plan - FAQs](https://support.optisigns.com/hc/en-us/articles/23565267463315?ref=related) 
+- [How to Design Kiosk Apps Using Kiosk Designer Pro](https://support.optisigns.com/hc/en-us/articles/15313086319763?ref=related) 
+- [Getting Started with Touch Screen Kiosks](https://support.optisigns.com/hc/en-us/articles/31449657955347?ref=related) 
+- [Kiosk Setup Hub](https://support.optisigns.com/hc/en-us/articles/44650391786131?ref=related) 
+- [How to use Kiosk Lite (formerly known as Interactive Kiosk app)](https://support.optisigns.com/hc/en-us/articles/360053993934?ref=related) 
+
+---
 ****
 ## That's all!
 You can change these default settings at any time or adjust the settings manually within the kiosk apps.
