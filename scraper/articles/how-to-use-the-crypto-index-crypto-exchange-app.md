@@ -31,6 +31,14 @@ Enter the details needed.
 Click **Save**. 
 After Saving, you can preview the wall. It may take several seconds for the app prepare your wall.
 ---
+
+## Related Articles
+ 
+- [How to Use the Currency Exchange App](https://support.optisigns.com/hc/en-us/articles/360049156234?ref=related) 
+- [How to use Market Index App](https://support.optisigns.com/hc/en-us/articles/360049155994?ref=related) 
+- [How to Use the Stock App](https://support.optisigns.com/hc/en-us/articles/360044115513?ref=related) 
+
+---
 ****
 ### That's all!
 You have created your Crypto Index, Exchange Wall.
