@@ -32,3 +32,13 @@ Very large interactive free-standing display.
 ---
 
 ## Where to Buy the OptiKiosk
+
+---
+
+## Related Articles
+ 
+- [Kiosk10](https://support.optisigns.com/hc/en-us/articles/44652521310099?ref=related) 
+- [Kiosk32](https://support.optisigns.com/hc/en-us/articles/44669013147923?ref=related) 
+- [Kiosk50](https://support.optisigns.com/hc/en-us/articles/46299245284243?ref=related) 
+- [Getting Started with Touch Screen Kiosks](https://support.optisigns.com/hc/en-us/articles/31449657955347?ref=related) 
+- [Where to Buy OptiSigns Devices](https://support.optisigns.com/hc/en-us/articles/32129032857875?ref=related)

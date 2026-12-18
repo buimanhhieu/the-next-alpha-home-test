@@ -63,5 +63,14 @@ The bar at the top shows how many posts you have selected, with three buttons on
 
 Your changes apply as soon as you make them. Close the window when you are done.
 
+---
+
+## Related Articles
+ 
+- [How far back or how many posts will be fetched for my Social Walls?](https://support.optisigns.com/hc/en-us/articles/360042424294?ref=related) 
+- [How to Use the Social Mix App](https://support.optisigns.com/hc/en-us/articles/4403267825171?ref=related) 
+- [Feeds and How to Use Them](https://support.optisigns.com/hc/en-us/articles/24338756617747?ref=related) 
+- [Using the X Social App / Add-On](https://support.optisigns.com/hc/en-us/articles/55709616003219?ref=related) 
+
 ### That’s all!
 OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).

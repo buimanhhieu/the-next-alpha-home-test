@@ -86,6 +86,15 @@ Enter the email addresses of the external users you'd like to share it with and 
 
  
 
+---
+
+## Related Articles
+ 
+- [How to Share Contents with Other Users/Teams](https://support.optisigns.com/hc/en-us/articles/18986181635859?ref=related) 
+- [How to Create and Use Nested Playlists](https://support.optisigns.com/hc/en-us/articles/360043621953?ref=related) 
+- [Folder Level Permissions](https://support.optisigns.com/hc/en-us/articles/360044600474?ref=related) 
+- [How to use Approval Workflow feature](https://support.optisigns.com/hc/en-us/articles/360063693093?ref=related) 
+- [User Management Example - Chain Restaurant or Retail Store with Multiple Locations](https://support.optisigns.com/hc/en-us/articles/43657735780627?ref=related) 
 ****
 ### That's all!
 If you have any additional questions, concerns, or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)

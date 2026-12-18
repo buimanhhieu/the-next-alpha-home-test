@@ -51,3 +51,13 @@ OMN: **OM46N, OM55N.
 OHF:** OH55F.
 **OHN**: OH85N, OH85N-SK, OH85N-DK, OH85N-S. 
  OptiSigns is a leader in [digital signage software](https://www.optisigns.com/). If you have questions or need additional help, please contact us at [support@optisigns.com.](mailto:support@optisigns.com)
+
+---
+
+## Related Articles
+ 
+- [Setting Up Your Samsung Smart Signage Platform (SSSP - Commercial Grade)](https://support.optisigns.com/hc/en-us/articles/11116333259283?ref=related) 
+- [Installing OptiSigns on Samsung Tizen Smart TVs](https://support.optisigns.com/hc/en-us/articles/14726570281875?ref=related) 
+- [Cannot find the OptiSigns app on Your Samsung Smart TV](https://support.optisigns.com/hc/en-us/articles/15268811715347?ref=related) 
+- [Samsung Tizen TVs Troubleshooting Guide](https://support.optisigns.com/hc/en-us/articles/28424138317971?ref=related) 
+- [What hardware and devices are supported?](https://support.optisigns.com/hc/en-us/articles/360021855653?ref=related)

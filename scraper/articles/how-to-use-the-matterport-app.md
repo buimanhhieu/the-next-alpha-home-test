@@ -51,5 +51,14 @@ Back in **Edit Screen**, hit **Save**. Your Matterport tour will now display on 
 
 Your Matterport app can also be displayed in a Playlist or Schedule, or as one zone of a [Split Screen](https://support.optisigns.com/hc/en-us/articles/360026559573).
 
+---
+
+## Related Articles
+ 
+- [How to Use the Website App and Display URLs on OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016382473?ref=related) 
+- [How to use Embed App](https://support.optisigns.com/hc/en-us/articles/360035815114?ref=related) 
+- [How to Use the Advanced Website App](https://support.optisigns.com/hc/en-us/articles/5149077938835?ref=related) 
+- [Assign content to your screens](https://support.optisigns.com/hc/en-us/articles/360016375153?ref=related) 
+
 ### That’s all!
 OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).

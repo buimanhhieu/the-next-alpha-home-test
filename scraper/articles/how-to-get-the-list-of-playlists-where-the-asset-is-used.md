@@ -13,6 +13,14 @@ You can see all the playlists in the popup window, and the playlist name is clic
 
  
 
+---
+
+## Related Articles
+ 
+- [How to replace/update an existing asset (image, video, documents)](https://support.optisigns.com/hc/en-us/articles/1500009498782?ref=related) 
+- [How to Create & Use Playlists](https://support.optisigns.com/hc/en-us/articles/28295104605843?ref=related) 
+- [Add 1 or multiple assets to many playlists at the same time](https://support.optisigns.com/hc/en-us/articles/4404616139411?ref=related) 
+- [How Can I Remove/Delete Uploaded Files or Assets?](https://support.optisigns.com/hc/en-us/articles/360025661053?ref=related) 
 ****
 ### That's all!
 This is how you can get the list of playlists where the asset is used.

@@ -42,6 +42,15 @@ This component can then be moved around and placed as needed. It will be present
 
 To delete a Custom Component, hover over it and click the trash can:
 
+---
+
+## Related Articles
+ 
+- [Getting Started with Designer](https://support.optisigns.com/hc/en-us/articles/42087942047379?ref=related) 
+- [Widgets in Designer](https://support.optisigns.com/hc/en-us/articles/42436941395475?ref=related) 
+- [Photos, GIFs, and QR Codes in Designer](https://support.optisigns.com/hc/en-us/articles/42526907045651?ref=related) 
+- [Brand Kit and Enforcing Brand Guidelines](https://support.optisigns.com/hc/en-us/articles/42313875427859?ref=related) 
+- [How to organize templates and share across teams](https://support.optisigns.com/hc/en-us/articles/4428997257491?ref=related) 
 ****
 ### That’s all!
 OptiSigns is the leader in[digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](support@optisigns.com).

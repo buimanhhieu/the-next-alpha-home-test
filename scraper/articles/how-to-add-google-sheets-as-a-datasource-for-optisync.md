@@ -55,3 +55,13 @@
     **[How to Set Up Dynamic Data Mapping with OptiSync](https://support.optisigns.com/hc/en-us/articles/29217646663187)**    
 ## That's it!
  Now you've successfully added your Excel spreadsheet as a DataSource to be used for data mapping with OptiSync!
+
+---
+
+## Related Articles
+ 
+- [How to Set Up Dynamic Data Mapping with OptiSync](https://support.optisigns.com/hc/en-us/articles/29217646663187?ref=related) 
+- [How to Display Birthday Lists with OptiSync Data Mapping and Google Sheets](https://support.optisigns.com/hc/en-us/articles/29979283289235?ref=related) 
+- [How to add a Microsoft 365 Excel Spreadsheet as a DataSource for OptiSync](https://support.optisigns.com/hc/en-us/articles/29863080711059?ref=related) 
+- [How to Display Dynamic Event Schedules Using OptiSync](https://support.optisigns.com/hc/en-us/articles/33468569218067?ref=related) 
+- [How to Use Google Sheets with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360056977214?ref=related)

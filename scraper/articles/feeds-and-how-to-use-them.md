@@ -36,3 +36,13 @@ Finally, push your Feeds to your screen! If you need help learning how to do thi
 Each feed has a recommended duration. This way it helps keep the screen fresh, not repetitive content.
 
 ## That's it!
+
+---
+
+## Related Articles
+ 
+- [How to Create & Use Playlists](https://support.optisigns.com/hc/en-us/articles/28295104605843?ref=related) 
+- [How to Use the Emergency Feed App](https://support.optisigns.com/hc/en-us/articles/4409673381011?ref=related) 
+- [How to Create and Use the Split Screen App](https://support.optisigns.com/hc/en-us/articles/360026559573?ref=related) 
+- [How to Use RSS feeds with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360037965133?ref=related) 
+- [How to use MRSS feeds with OptiSigns](https://support.optisigns.com/hc/en-us/articles/4409448788499?ref=related)

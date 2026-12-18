@@ -61,5 +61,14 @@ Back in **Edit Screen**, hit **Save**. Your Zendesk dashboard will now display o
 
 Your Zendesk app can also be displayed in a Playlist or Schedule, or as one zone of a [Split Screen](https://support.optisigns.com/hc/en-us/articles/360026559573).
 
+---
+
+## Related Articles
+ 
+- [How to Use the Jira App](https://support.optisigns.com/hc/en-us/articles/360037416494?ref=related) 
+- [How to Use the Trello App](https://support.optisigns.com/hc/en-us/articles/360050244454?ref=related) 
+- [How to Use the Slack App](https://support.optisigns.com/hc/en-us/articles/4407335862931?ref=related) 
+- [How to Use the Monday.com App](https://support.optisigns.com/hc/en-us/articles/11032964830227?ref=related) 
+
 ### That’s all!
 OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
