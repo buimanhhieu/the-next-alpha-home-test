@@ -1,216 +1,227 @@
 # How to Display Microsoft Power BI Dashboards & Reports with OptiSigns
 **Source:** https://support.optisigns.com/hc/en-us/articles/360024859713-How-to-Display-Microsoft-Power-BI-Dashboards-Reports-with-OptiSigns
 
-### In this article, we'll show you how to display Microsoft Power BI reports and dashboards on your screens with OptiSigns, including rotating report pages, Kiosk Mode, and filters that target individual screens.
+### In this article, we'll show you how to display Microsoft Power BI reports and dashboards on your OptiSigns screens.
  
-- [What You'll Need and How it Works](#WhatYoullNeed) 
-- [Preparing Your Power BI Report](#Step1GetYourReportReadyInPowerBI) 
--  [Creating the Power BI App](#Step2AddThePowerBIApp)
-  - [Filter a Report](#FilterAReport)
-  
+- [What You'll Need and How It Works](#WhatYoullNeed) 
+- [Prepare Your Report in Power BI](#PrepareYourReportInPowerBI) 
+- [Create a Power BI App in OptiSigns](#CreateAPowerBIAppInOptiSigns) 
+- [Filter a Report](#FilterAReport) 
 - [Troubleshooting and Frequently Asked Questions](#Troubleshooting) 
-Put live Power BI reports and dashboards on any screen. OptiSigns signs in to Power BI through Microsoft's official APIs, keeps the report up to date, and can rotate through the report pages you pick or turn a report into a touch-screen kiosk.
+With the Power BI app, you can show a Power BI report or dashboard on any OptiSigns screen. You can rotate through the pages of a report, turn a report into a touch dashboard, or filter one report so each screen shows its own data.
 
 ---
 
 ## What You'll Need
  
-- An OptiSigns account on the [Pro Plus plan](https://www.optisigns.com/pricing) or above. 
-- A screen [set up and paired](https://www.optisigns.com/blog/how-to-set-up-digital-signs-with-optisigns-and-amazon-fire-tv) with OptiSigns. 
-- A published Power BI report or dashboard in the Power BI service (app.powerbi.com or Microsoft Fabric). 
-- A way to connect: 
-  -  **Direct Login** - A Microsoft account that can open the report in Power BI. 
-  -  **Service Principal** - An Azure app registration set up for Power BI. This needs the Pro Plus, Engage or Enterprise plan. See [How to Set Up a Power BI Service Principal for Use with OptiSigns](https://support.optisigns.com/hc/en-us/articles/32860569148819-How-to-Set-Up-a-PowerBI-Service-Principal-for-Use-in-OptiSigns). 
-  
+- An OptiSigns account on the [Pro Plus plan or higher](https://www.optisigns.com/pricing)  
+- An [OptiSigns-enabled device](https://support.optisigns.com/hc/en-us/articles/360021855653), set up and paired with a screen ([see our Getting Started guide](https://support.optisigns.com/hc/en-us/articles/18823504383891)) 
+- A report or dashboard in the Power BI service (app.powerbi.com or Microsoft Fabric) 
+- A way to connect to Microsoft, either **Direct Login** or a **Service Principal**  
+**Direct Login** uses a Microsoft account that can open the report in Power BI. A **Service Principal** is an app registration in Microsoft Azure, set up for Power BI. See [How to Set Up a Power BI Service Principal for Use in OptiSigns](https://support.optisigns.com/hc/en-us/articles/32860569148819).
 
 ---
 
 ## How It Works
-You add a **Power BI** app to your assets, connect it to Microsoft, and choose a report or dashboard. OptiSigns shows it on your screens and checks for updated data on the interval you set. A report can play in one of three ways:
+You create a Power BI app in OptiSigns, connect it to Microsoft, and choose a report or dashboard. Your screens then show it and check for updated data on the interval you set.
+
+A report can play in one of three ways:
 
  
--  **One page** - The report opens on its default page. 
--  **Rotating pages** - You pick which report pages to show and how long each one stays up. The screen cycles through them in order. 
--  **Kiosk Mode** - The report becomes a touch dashboard. Viewers tap to filter and switch pages themselves. 
-Dashboards have no pages, so they always show as a single view.
+-  **One page** - The screen shows a single page of the report. 
+-  **Rotating pages** - The screen cycles through the pages you select, and you set how long each one stays up. 
+-  **Kiosk Mode** - The report becomes a touch dashboard. Viewers tap to filter it and switch pages themselves. 
+A dashboard has no pages, so it always shows as a single view.
 
 ---
 
-## Preparing Your Report in Power BI
-If you'll pick your report with **Browse **inside the OptiSigns portal, skip this step and [follow from here](#Step4ChooseYourReportOrDashboard). Otherwise, copy the report's URL.
+## Prepare Your Report in Power BI
+If your report is already in the Power BI service, you can skip this section and pick it with **Browse** when you create the app. If you would rather paste a link, copy it as shown below.
 
-**Report in the Power BI service.** Open the report in your browser and copy the URL from the address bar. Use the address bar URL, not a **Share** link.
+### Copy the Link to a Report
+Open the report in your browser and copy the URL from the address bar. Do not use a **Share** link.
 
-**Report from Power BI Desktop.** Click **Publish** on the **Home** ribbon.
+### Publish a Report from Power BI Desktop
+A report that exists only on your computer has to be published first. In Power BI Desktop, click **Publish** on the **Home** ribbon.
 
-Choose the workspace to publish to.
+Choose the workspace to publish to and click **Select**.
 
-When publishing finishes, click **Open in Power BI**.
+When publishing finishes, click the **Open** link to open the report in Power BI. You can then copy its URL from the address bar.
 
-Copy the URL of the report that opens.
-
----
-
-In the [OptiSigns portal](https://app.optisigns.com/), go to **Files/Assets** and click **Apps**.
-
-Search for **Power BI** and click the tile.
-
-The Power BI app opens with four sections: **Connect**, **Dashboard**, **Filters** and **Display**.
+For more, see Microsoft's guide [Publish and share in Power BI](https://docs.microsoft.com/en-us/power-bi/guided-learning/publishingandsharing?tutorial-step=11).
 
 ---
 
-## Connect to Microsoft
-Under **Choose Authentication Method**, pick **Direct Login** or **Service Principal**. In order to choose a Service Principal, you'll need to have set one up. See [How to Set Up a Power BI Service Principal for Use in OptiSigns](https://support.optisigns.com/hc/en-us/articles/32860569148819-How-to-Set-Up-a-Power-BI-Service-Principal-for-Use-in-OptiSigns).
+## Create a Power BI App in OptiSigns
+In the OptiSigns portal, go to **Files/Assets** and click **Apps**.
 
-### Direct Login
-Click **Sign in with Microsoft** and sign in with an account that can open the report. When it works, the button reads **Authorized with Microsoft as** followed by your name.
+Search for **Power BI** and select it.
 
-### Service Principal
-A service principal lets screens keep showing reports without depending on one person's Microsoft account. Select **Service Principal**, then choose a saved connection from **Select Service Principal Integration**.
+The app opens with four sections: **Connect**, **Dashboard**, **Filters**, and **Display**. Under **Choose Authentication Method**, select **Direct Login** or **Service Principal**.
 
-To add a connection here, open the picker and choose **New Power BI connection**. Only an account Owner, Super Admin, or Teamspace admin can add one.
+### Connect with Direct Login
+Click **Sign in with Microsoft** and sign in with an account that can open the report. When it works, the button reads **Authorized with Microsoft as**, followed by your name.
 
-You can also manage connections from **Integrations** → **Power BI** → **Add Azure Service Principal**.
+### Connect with a Service Principal
+A service principal is not tied to one person's Microsoft account, so your screens keep working when someone leaves or changes their password.
 
-Enter a **Name**, then the **Application (client) ID**, **Application (client) Secret** and **Directory (tenant) ID** from your Azure app registration, and click **Add**. For the Azure side of the setup, see [How to Set Up a Power BI Service Principal for Use with OptiSigns](https://support.optisigns.com/hc/en-us/articles/32860569148819-How-to-Set-Up-a-PowerBI-Service-Principal-for-Use-in-OptiSigns).
+Select **Service Principal**, then choose your connection under **Select Service Principal Integration**.
 
----
+If you have not added a connection yet, open the dropdown and click **New Power BI connection**.
 
-## Choose your Report or Dashboard
-In the **Dashboard** section, click **Browse** next to **Select report or Enter URL**. Pick a workspace.
+You can also add one from the Integrations page. Click your avatar at the top right, then **More**, then **Integrations**, and click **Add Connection**.
 
-Then pick the report or dashboard, and click **Select**.
+Search for **Power BI** and select it.
 
-The URL fills in, and **Name** is filled in from the report's name. The name is what you'll see in your assets list, and you can change it.
+Either way, you will see the **Add Azure Service Principal** form. Fill it in with the details from your Azure app registration:
 
-You can paste the URL you copied in Step 1 into **Select report or Enter URL** instead. Links from app.powerbi.com and Microsoft Fabric both work.
+ 
+-  **Name** - Anything that helps you recognize this connection. 
+-  **Application (client) ID** - The ID of the app registration. 
+-  **Application (client) Secret** - The secret you created for it. 
+-  **Directory (tenant) ID** - The ID of your Microsoft organization. 
+Click **Add**.
 
----
+Your service principal also needs access to the workspace your report is in, and that workspace needs to be on a dedicated capacity (Microsoft Fabric or Premium).
 
-## Choose How the Report Plays
-The Power BI app allows several options for how, exactly, the report plays. You can display single pages, or set rotation. You can also set your report to be displayed and optimized for Kiosks.
+### Choose Your Report or Dashboard
+In the **Dashboard** section, click **Browse** and pick a workspace.
 
-### Rotate report pages
-Under **Select Pages**, tick each page you want to show, and set how many seconds it stays on screen. The default is 60 seconds and the minimum is 30. You can select up to 20 pages, and the header shows the total time for one full rotation.
+Choose the report or dashboard and click **Select**.
 
-Leave every page unticked to show the report's default page only.
+OptiSigns fills in the URL. It also fills in **Name** if you left it blank. The name is what you will see in your Files/Assets list, and you can change it.
 
-### Kiosk Mode
-Turn on **Enable Kiosk Mode** to make the report a touch dashboard, where viewers tap to filter and switch pages. Then choose where Power BI shows its page tabs under **Page Tabs**: **Bottom** or **Left**.
+You can also paste a link into **Select report or Enter URL**. Links from app.powerbi.com and Microsoft Fabric both work.
 
----
+### Rotate Through Report Pages
+Under **Select Pages**, select each page you want to show and enter how many seconds it stays on screen. A page starts at 120 seconds, and the minimum is 30. You can select up to 20 pages, and they play in the order they have in the report.
 
-## Set the Update Interval and Save
-Open **Display** and set **Update Interval**, which is how often, in seconds, the app checks for updated data. 600 seconds (or 10 minutes) is the fastest interval possible.
+To show one page only, leave every page unselected. The screen shows the page your link points to, or the report's default page.
 
-Click **Save**. Your Power BI app now appears in your assets. You can assign it to a screen directly, or add it to a [Playlist](https://support.optisigns.com/hc/en-us/articles/28295104605843-How-to-Create-Use-Playlists) or [Schedule](https://support.optisigns.com/hc/en-us/articles/360016981853-Create-and-Using-Schedules-with-OptiSigns). Kiosk Mode reports go on a screen directly; they can't be playlist items.
+Turn on **Enable Kiosk Mode** to let viewers tap the report to filter it and switch pages. Under **Page Tabs**, choose whether the page tabs appear at the **Bottom** or on the **Left**.
+
+### Set the Update Interval
+Click **Display** and set **Update Interval**, which is how often the app checks for updated data. The default is 600 seconds (10 minutes), which is also the fastest setting.
+
+If you selected any pages, **Update Interval** is greyed out. Each page updates on its own page time instead.
+
+### Save and Assign the App to a Screen
+Click **Save**. The app stays open, and the preview appears after the first save.
+
+Then go to **Screens** and click **Edit** on the screen you want to use. Set **Content Type** to **Asset**, choose your Power BI app, and click **Save**.
+
+You can also add the app to a [Playlist](https://support.optisigns.com/hc/en-us/articles/28295104605843) or [Schedule](https://support.optisigns.com/hc/en-us/articles/360016981853). A Kiosk Mode report cannot go in a playlist, so assign it to the screen directly.
 
 ---
 
 ## Filter a Report
-Filters let one report show only the data a screen needs. For example, a sales report can show only the Central region.
+Filters let a report show only the data a screen needs. For example, a sales report can show only the Central region. Filters work with reports, not dashboards.
+
+### Find the Table, Column, and Value
+Each filter needs a **Table**, a **Column**, and a **Value** from your report. To find them, open the report in Power BI and click **Edit** (the pencil icon).
+
+In the **Data** pane, each group is a table, and each field inside it is a column. Select a column to see its values in the **Filters** pane. In this example, **Manufacturer** is the table, the **Manufacturer** field inside it is the column, and names such as **Abbas** are the values.
 
 ### Create a Filter
-Open the **Filters** section and click **Add Your First Filter**.
+In the Power BI app, click **Filters**, then **Add Your First Filter**.
 
-Each filter needs a **Table**, a **Column** and a **Value**. To find them, open the report in Power BI and click **Edit**.
+Enter the table, column, and value exactly as they appear in Power BI. Here, the report shows only rows where **Region** in the **Account** table is **Central**.
 
-In the **Data** pane, each folder is a table and each field inside it is a column. Select a column to see its values in the **Filters** pane. 
+To match values another way, change **Is** to a different operator, such as **Contains**, **Starts With**, or **Greater Than**. **Is Blank** and **Is Not Blank** do not need a value.
 
-In this example, **Manufacturer** is the table, the **Manufacturer** field inside it is the column, and names like **Abbas** are values.
+To check the same column for more than one thing, click **+** to add a condition. Then choose **AND** or **OR** next to **Condition Logic**.
 
-Enter the table, column and value in the filter. Here, the report shows only rows where **Region** in the **Account** table is **Central**.
+To filter on a different column, click **Add New Filter**. Each filter is numbered in order.
 
-Change **Is** to a different operator to match values another way. The options include **Contains**, **Starts With**, **Greater Than** and **Is Blank**.
+Click **Save** when you are done. OptiSigns leaves out any filter that is missing a table, a column, or a value, so check that each one is complete.
 
-Click **+** to add another condition to the same filter, then choose **AND** or **OR** under **Condition Logic**.
+### Show Different Data on Each Screen
+One Power BI app can show different data on different screens. You give each screen an attribute, such as its location, and use that attribute as the filter value.
 
-To filter on a different column, click **Add New Filter**.
-
-Each filter gets its own row, numbered in order.
-
-### Target Individual Screens with One Filter (optional)
-To make one Power BI app show different data on different screens, give each screen an attribute and use it as the filter value.
-
-Open the screen, go to **Edit Screen** → **Advanced** → **More**, and click the wrench icon (**Device Additional Attributes**).
+Go to **Screens** and click **Edit** on the screen. Open **Advanced**, then **More**, and click the wrench icon (**Device Additional Attributes**).
 
 Click **New Attribute**.
 
-Enter a key and a value, such as **Location** and **Central**, and click **Update**. Repeat for each screen with its own value.
+Enter a key and a value, such as **Location** and **Central**. Keys cannot contain spaces, and each screen can have up to 10 attributes.
 
-In the Power BI app's filter, enter the key in double curly braces as the **Value**: `{{Location}}`. Each screen then fills in its own value.
+Click **Update**, then click **Save** on the **Edit Screen** dialog. The attribute is not stored until you save the screen. Repeat this for each screen, with its own value.
 
-For more about attributes, see [Edit Screen — What does each option do](https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-does-each-option-do#attributes).
+In the Power BI app, enter the key in double curly braces as the filter **Value**, such as `{{Location}}`. Each screen then fills in its own value.
 
-### Save and reuse filters (optional)
-To reuse a set of filters in other Power BI apps, click **Save Filter**.
+For more about attributes, see [Edit Screen Options](https://support.optisigns.com/hc/en-us/articles/360048914673#attributes).
 
-Give it a **Filter Name** and an optional **Description**, then click **Save My Filters**. Saved filters are available across your account.
+### Save and Reuse Filters
+To use the same filters in another Power BI app, click **Save Filter**.
 
-To apply a saved filter, click **Load Filter** and choose it from the list. Each saved filter has an edit (pencil) and a delete (trash) icon.
+Enter a **Filter Name** and, if you like, a **Description**. Then click **Save My Filters**. Everyone who builds Power BI apps in your account can use the saved filter.
 
-Editing opens **Edit Filter**, where you can change the name, description and conditions. Click **Update Filter** to save. The changes apply everywhere the filter is used.
+In the other app, click **Load Filter** and choose the filter from the list. This replaces any filters already in that app.
+
+To change a saved filter, click the pencil icon next to it, make your changes, and click **Update Filter**. To delete it, click the trash icon.
 
 ---
 
-**"Please enter a valid Power BI or Fabric URL".** 
+## Troubleshooting
+Here are a few of the more common issues our customers may face when using the Power BI app, and how to solve them.
 
-The link must start with `https://app.powerbi.com/` or `https://app.fabric.microsoft.com/`. Copy it from the browser address bar, or use **Browse**.
+#### "Please enter a valid Power BI or Fabric URL"
+The link must start with `https://app.powerbi.com/` or `https://app.fabric.microsoft.com/`. Copy it from your browser's address bar, or use **Browse** instead.
 
-**"This link doesn't point to a report or dashboard".** 
+#### "This link doesn't point to a report or dashboard."
+The link is from Power BI but opens something else, such as a workspace. Open the report itself and copy that URL. You can still save the app with this message showing, but it will have nothing to display.
 
-The URL is from Power BI but isn't a report or dashboard page, such as a workspace or app link. Open the report itself and copy that URL.
+#### Browse Is Greyed Out
+Connect to Microsoft first. In the **Connect** section, sign in with **Direct Login** or choose a Service Principal connection.
 
-**Browse is greyed out.** 
+#### "Could not load workspaces."
+With **Direct Login**, sign in to Microsoft again. With a **Service Principal**, check in Power BI that it has access to the workspace.
 
-Connect first. Sign in with Microsoft, or select a service principal connection in **Connect**.
+#### "No pages found for this report."
+Check that the report opens in Power BI, then click **Reload** next to **Select Pages**.
 
-**"Could not load workspaces".** 
+#### "These pages are no longer in this report:"
+A page you selected has been deleted from the report in Power BI. To clear the message, create a new Power BI app for the report and select the pages you want to show.
 
-The connected account or service principal can't list your workspaces. Sign in again with **Direct Login**. For a service principal, check that it has access to the workspace in Power BI.
+#### Enable Kiosk Mode Is Greyed Out
+Kiosk Mode is not available for dashboards, or while two or more pages are selected. Clear the extra pages under **Select Pages** and try again. If you already saved the app with two or more pages, create a new Power BI app for Kiosk Mode.
 
-**"No pages found for this report".** 
+#### "Ask a team admin to add a Power BI connection"
+Your role cannot add connections. Ask an account admin or Teamspace admin to add one, as shown in [Connect with a Service Principal](#ConnectWithAServicePrincipal).
 
-The report didn't return any pages. Check that it opens in Power BI, then click **Reload** next to **Select Pages**.
+#### My Screen Says My Power BI Access or Sign-In Has Expired
+Microsoft has ended the sign-in, often because of a password change or a new security policy. Open the Power BI app in OptiSigns, click **Authorized with Microsoft as**, sign in again, and click **Save**. To avoid this in future, connect with a Service Principal.
 
-**"These pages are no longer in this report".** 
+#### My Screen Says the Workspace Is on Shared Capacity
+A Service Principal can only show reports from a workspace on a dedicated capacity. Ask your Power BI admin to move the workspace to Microsoft Fabric or Premium, or change the app to **Direct Login**.
 
-A page you selected was renamed or removed in Power BI. Untick it, or pick its replacement, and save.
+#### My Report Shows in the Portal but Not on My Screen
+This is usually a network issue. Check that the screen's network allows Microsoft's Power BI sites. An older smart TV may also have a browser that is too old for Power BI. In that case, connect an [OptiSigns Android Player](https://www.optisigns.com/product/hardware/android-player) to the TV.
 
-**Enable Kiosk Mode is greyed out.** 
-
-Kiosk Mode works with reports only, and not while pages are selected. Untick every page under **Select Pages**.
-
-**"Ask a team admin to add a Power BI connection".** 
-
-Only team admins can create service principal connections. Ask an admin to add one under **Integrations** → **Power BI**.
-
-For more about publishing in Power BI, see Microsoft's guide [Publish and share in Power BI](https://docs.microsoft.com/en-us/power-bi/guided-learning/publishingandsharing?tutorial-step=11).
+#### My Report Is Slow or Crashes
+Large reports need more memory and processing power than many built-in TV players have. We recommend the [OptiSigns Pro Player](https://www.optisigns.com/product/hardware/pro-digital-signage-player) or [ProMax Player](https://www.optisigns.com/product/hardware/promax-digital-signage-player) for them.
 
 ---
 
 ## Frequently Asked Questions
-Here are some of the most commonly asked questions we find with customers using Power BI on OptiSigns.
 
-### How does security work with the Power BI integration?
-OptiSigns connects through Microsoft's official Power BI APIs and asks only for read access. With **Direct Login**, you sign in on Microsoft's own page, so OptiSigns never sees your password, and the access tokens it keeps are encrypted. A Microsoft admin may need to approve OptiSigns once for your organization. You can then [manage OptiSigns in your Enterprise App](https://support.optisigns.com/hc/en-us/articles/4403616315539) settings in Azure.
+#### Should I Use Direct Login or a Service Principal?
+**Direct Login** is quicker to set up. Your screens depend on that person's Microsoft account, so the report stops if the account is disabled or its password changes.
 
-### Should I use Direct Login or a Service Principal?
-**Direct Login** is the quickest to set up and works on any plan that includes the Power BI app. The report keeps playing only while that Microsoft account stays valid. A **Service Principal** isn't tied to a person, so it suits organizations that manage many screens. It needs the Pro Plus, Engage or Enterprise plan.
+A **Service Principal** takes more setup in Azure, but it does not depend on one person. It suits organizations with many screens.
 
-### How do I make the report fit my screen?
-In Power BI, open the report in **Edit** mode, go to **View**, and choose **Fit to page**. Then save the report.
+#### How Do I Make a Report Fit My Screen?
+In Power BI, open the report and click **Edit**. Then click **View**, choose **Fit to page**, and save the report.
 
-For the best results, we recommend the [OptiSigns Android Player](https://www.optisigns.com/product/hardware/android-player).
+#### Is My Microsoft Account Safe?
+Yes. You sign in on Microsoft's own page, so OptiSigns never sees your password. OptiSigns asks only for read access, and the access tokens it keeps are encrypted. Your Microsoft admin can review or remove that access at any time. See [How to Approve OptiSigns as an Enterprise App on Microsoft Azure](https://support.optisigns.com/hc/en-us/articles/4403616315539).
 
-### My report shows in the portal but not on my screen.
-This is usually a network issue, so check that the screen can reach Microsoft's Power BI sites. Samsung (SSSP) and LG (webOS) displays need a browser engine of Chromium 95 or later to show Power BI, which is a Microsoft requirement. If your display is older, the [Android Player](https://www.optisigns.com/product/hardware/android-player) is a reliable alternative.
+#### Does This Work with Power BI for US Government?
+No. The Power BI app does not accept links from Power BI for US Government (GCC or GCC High). As a workaround, you can show the report through the [SharePoint app](https://support.optisigns.com/hc/en-us/articles/4414539282067).
 
-### My report lags or crashes.
-Large reports need more memory and processing power than many built-in TV players have. We recommend the [OptiSigns Pro Player](https://www.optisigns.com/product/hardware/pro-digital-signage-player) or [ProMax Player](https://www.optisigns.com/product/hardware/promax-digital-signage-player) for large reports.
+---
 
-### Does this work with Power BI for US Government (GCC / GCC High)?
-Not directly. Government-cloud Power BI URLs aren't supported by the Power BI app. As a workaround, display the report with the [SharePoint app](https://support.optisigns.com/hc/en-us/articles/4414539282067-Displaying-SharePoint-Sites-on-OptiSigns).
+## Contact Support
+Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or contact [support@optisigns.com](mailto:support@optisigns.com) for additional help with the Power BI app.
 
 ---
 
@@ -220,7 +231,4 @@ Not directly. Government-cloud Power BI URLs aren't supported by the Power BI ap
 - [How to approve OptiSigns as Enterprise App on Microsoft Azure (for Power BI, Calendar, etc. access)](https://support.optisigns.com/hc/en-us/articles/4403616315539?ref=related) 
 - [Displaying SharePoint Sites on OptiSigns](https://support.optisigns.com/hc/en-us/articles/4414539282067?ref=related) 
 - [How to Use Microsoft PowerPoint with OptiSigns](https://support.optisigns.com/hc/en-us/articles/4414355658899?ref=related) 
-- [Broadcast: Send Scheduled Snapshots of Your Dashboards](https://support.optisigns.com/hc/en-us/articles/55416185869331?ref=related) 
-
-### That’s all!
-OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
+- [Broadcast: Send Scheduled Snapshots of Your Dashboards](https://support.optisigns.com/hc/en-us/articles/55416185869331?ref=related)

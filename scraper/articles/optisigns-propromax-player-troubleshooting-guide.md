@@ -133,7 +133,7 @@ There are two ways to use the **Device Log **feature:
 
 1. By plugging in an external device to the player, then hitting the **Device Log **button on the **About **menu. This will bring up a box letting you know the log has been exported to the external device:
 
-1. By using the ***collectDeviceLog *******[Remote Command](https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices) from the OptiSigns portal. This will provide a download link that you can use to obtain the log:
+1. By using the ***collectDeviceLog *******[Remote Command](https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices) from the OptiSigns portal. Our support team needs to enable Remote Commands for your account first. To request it, contact [support@optisigns.com](mailto:support@optisigns.com). The command will provide a download link that you can use to obtain the log:
 
 This can be extremely helpful for troubleshooting any issues that might have occurred when the device was not being closely monitored.
 

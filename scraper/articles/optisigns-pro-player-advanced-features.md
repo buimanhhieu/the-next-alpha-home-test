@@ -16,7 +16,7 @@ The [OptiSigns Pro Digital Signage Player](https://shop.optisigns.com/collection
  
 - An OptiSigns Gen 3 Pro Player or ProMax Player running version **5.6.33** or later. If you don't see an option described here, update the player first (see [OTA Updates](#OTAUpdates)). 
 - A paired screen that is online, for anything you do from the OptiSigns portal. 
-- For the system terminal: **Enable Remote Command** turned on for your account (see [Open the System Terminal](#OpenTheSystemTerminal)). 
+- For the system terminal: remote commands enabled for your account by our support team, and **Enable Remote Command** turned on (see [Open the System Terminal](#OpenTheSystemTerminal)). 
 - For the Device Log, a USB drive or microSD card. For a factory reset, a USB keyboard. 
 
 ---
@@ -97,7 +97,7 @@ With **802.1x Ethernet** on, three more fields appear for an enterprise Ethernet
 The Pro Player has a system terminal for typing commands on the device. You open it on the screen from the OptiSigns portal with a remote command.
 
 ### Turn On Remote Commands
-Remote commands are off by default. Go to [Preferences](https://app.optisigns.com/app/s/preference-settings) and check **Enable Remote Command**. For security, only the account's Super Admin sees this setting.
+Remote commands are off by default. For security reasons, our support team needs to enable them for your account first. To request it, contact [support@optisigns.com](mailto:support@optisigns.com). Once they are enabled, go to [Preferences](https://app.optisigns.com/app/s/preference-settings) and check **Enable Remote Command**. For security, only the account's Super Admin sees this setting.
 
 ### Send the showTerminal Command
 Go to **Screens**, click the three-dot button and choose **Execute Remote Commands**. Pick the screen paired with your Pro Player, type **showTerminal** in the **Command** box and click **Submit**.

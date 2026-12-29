@@ -4,7 +4,7 @@
 The easiest way to get started with the development is to use the provided web-based GraphQL IDE. You can access it from here.
 [https://graphql-gateway.optisigns.com/graphql](https://graphql-gateway.optisigns.com/graphql) 
 
- You also will need API key to provide authorization to your account. You can learn how to get your API key from [here](https://support.optisigns.com/hc/en-us/articles/4414563797139-Generate-Manage-OptiSigns-API-Key).
+ You also will need API key to provide authorization to your account. You can learn how to get your API key from [here](https://support.optisigns.com/hc/en-us/articles/4414563797139-Generate-Manage-OptiSigns-API-Key). API keys are not available during a free trial.
 
  ****
 #### Query and Mutation
@@ -68,3 +68,15 @@ query{
  **Previous Article - [Generate and Manage API Key](https://support.optisigns.com/hc/en-us/articles/4414563797139-Generate-Manage-OptiSigns-API-Key)**
 
  **Next Article - [GraphQL API Tutorial: Pair and Assign Content to Screen](https://support.optisigns.com/hc/en-us/articles/4414553099667-GraphQL-API-Tutorial-Pair-and-Assign-Content-to-Screen)**
+
+  
+
+---
+
+## Related Articles
+ 
+- [GraphQL API Tutorial: Pair and Assign Content to Screen](https://support.optisigns.com/hc/en-us/articles/4414553099667?ref=related) 
+- [Generate & Manage an OptiSigns API Key](https://support.optisigns.com/hc/en-us/articles/4414563797139?ref=related) 
+- [API Reference](https://support.optisigns.com/hc/en-us/articles/4414558392339?ref=related) 
+- [Tutorial: Create, Update, Add, Remove items from Playlists](https://support.optisigns.com/hc/en-us/articles/4414558295955?ref=related) 
+- [How to Integrate API and Publish API Data via OptiSync](https://support.optisigns.com/hc/en-us/articles/22875592994195?ref=related)

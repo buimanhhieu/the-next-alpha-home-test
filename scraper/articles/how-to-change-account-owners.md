@@ -17,11 +17,21 @@ You can change owner to another user/admin in OptiSigns by:
 
 You can change back by asking the new Owner to make you Owner again.
 
+If you're the Owner and you can't log in, see [Forgot Your Password or Didn't Get the Reset Email](https://support.optisigns.com/hc/en-us/articles/59039625496211).
+
 ## How to Transfer Account Ownership if Owner Has Left the Organization
 In some cases, the person who owns the account may leave the organization they are managing OptiSigns for, suddenly or otherwise. In this case, it is necessary for someone else to assume account ownership.
 
-To do this, an authorized representative will need to fill out [this form](https://app-na1.hubspotdocuments.com/documents/20629229/view/1117090375?accessId=0b4807) and submit it to [support@optisigns.com](mailto:support@optisigns).
+To do this, an authorized representative will need to fill out [this form](https://app-na1.hubspotdocuments.com/documents/20629229/view/1117090375?accessId=0b4807) and submit it to [support@optisigns.com](mailto:support@optisigns.com).
 
+---
+
+## Related Articles
+ 
+- [Advanced Security: Managing User Roles](https://support.optisigns.com/hc/en-us/articles/360046356113?ref=related) 
+- [How to Delete Your Account from OptiSigns](https://support.optisigns.com/hc/en-us/articles/4404608957075?ref=related) 
+- [Multi-users: Invite your team members to your account](https://support.optisigns.com/hc/en-us/articles/360016990233?ref=related) 
+- [Advanced: How to assign security for users to only edit certain zones of the screens](https://support.optisigns.com/hc/en-us/articles/1500002047642?ref=related) 
 ****
 ### That's all!
 You have changed the owner to another account successfully.
