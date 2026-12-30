@@ -55,7 +55,6 @@ You can use these apps on the Free Plan:
 -  **Social counters** - Facebook Counter, Instagram Counter, Twitter Counter. 
 -  **YouTube** - YouTube, YouTube Playlist, YouTube Channel, YouTube Live Schedule. 
 -  **Reviews** - Google Reviews. 
--  **Other** - Local Folder, 25Live. 
 Apps not on this list show a lock and need a paid plan.
 
 ---
